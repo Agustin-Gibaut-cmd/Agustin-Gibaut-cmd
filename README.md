@@ -2,7 +2,7 @@
 
 <div align="left">
 <p>Soy un desarrollador full-stack apasionado por construir software intuitivo, escalable y seguro. Me gusta combinar un diseño de interfaz limpio con Clean Code y principios SOLID, y cuento con una base sólida tanto en desarrollo front-end como back-end.<br>
-Actualmente estoy en el último año de la Tecnicatura Superior en Desarrollo de Software en <strong>ISPC</strong> mientras me preparo para ingresar a Ingeniería en Sistemas de Información en <strong>UTN FRC</strong>, desarrollando aplicaciones listas para producción con Angular, React, Python (Django REST Framework), Node.js, Java y Kotlin. También publico paquetes open-source en npm y desarrollo soluciones web a medida a través de <strong>Moonlyd Software</strong>, usando a diario Arch Linux (Omarchy) y Windows 11.<br>
+Desarrollo aplicaciones listas para producción con Angular, React, Python (Django REST Framework), Node.js, Java y Kotlin, además de publicar paquetes open-source en npm y trabajar en entornos Linux y Windows.<br>
 Ya sea en un proyecto personal o colaborando en un equipo ágil, aporto una mentalidad pragmática, fuerte atención a la seguridad y accesibilidad, y curiosidad continua respaldada por buenas prácticas de ingeniería.<br>
 </p>
   <h3>Trabajando actualmente en:</h3>
