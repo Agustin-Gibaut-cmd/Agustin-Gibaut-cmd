@@ -7,32 +7,28 @@ on:
   push:
     branches:
       - main
-    paths:
-      - '.github/workflows/main.yml'
 
 permissions: {}
 
 jobs:
   generate:
-    name: Generate and deploy Pac-Man SVG
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
     permissions:
       contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
-      - name: Generate contribution graph SVGs
+      - name: generate contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: 'Agustin-Gibaut-cmd'
+          github_user_name: Agustin-Gibaut-cmd
           games: 'pacman'
           hide_month_labels: 'false'
 
-      - name: Push SVGs to output branch
+      - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
-          keep_history: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
