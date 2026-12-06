@@ -10,7 +10,7 @@ Ya sea en un proyecto personal o colaborando en un equipo ágil, aporto una ment
 Una aplicación web full-stack diseñada para la gestión de servicios técnicos y talleres de reparación. Construida con Angular (TypeScript) y Tailwind CSS en el frontend, y Python (Django REST Framework), PostgreSQL y MongoDB en el backend, contenedorizada con Docker, la plataforma gestiona órdenes de servicio, historial de clientes y equipos, y control de inventario. La desarrollé enfocándome en arquitectura modular, autenticación con cookies JWT, cumplimiento de accesibilidad WCAG AA y pruebas automatizadas. Visita el proyecto <a href="https://github.com/Agustin-Gibaut-cmd/TECHPRO">aquí</a>
 <br><br>
   <a href="https://github.com/Agustin-Gibaut-cmd/TECHPRO" rel="noreferrer">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Agustin-Gibaut-cmd&repo=TECHPRO&theme=neon&show_description=true" alt="TECHPRO" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Agustin-Gibaut-cmd&repo=TECHPRO&theme=default&show_description=true&hide_border=true" alt="TECHPRO" />
   </a>
 </div>
 <br>
@@ -84,15 +84,4 @@ Una aplicación web full-stack diseñada para la gestión de servicios técnicos
 </table>
 
 
-</div>
-<br>
-<br>
-
-<h2 align="left">Mis Estadísticas</h2>
-
-<div align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=Agustin-Gibaut-cmd&show_icons=true&rank_icon=default&locale=es&count-private=true&include_orgs=true&theme=neon&cache_seconds=0" height="175" alt="Estadísticas Generales Agustín Gibaut" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Agustin-Gibaut-cmd&langs_count=8&theme=neon&layout=compact&include_orgs=true&cache_seconds=0" height="175" alt="Lenguajes más usados Agustín Gibaut" />
-  <br>
-  <img src="https://github-readme-streak-stats-one-ecru.vercel.app?user=Agustin-Gibaut-cmd&theme=neon&locale=es" height="175" alt="Racha Agustín Gibaut" />
 </div>
