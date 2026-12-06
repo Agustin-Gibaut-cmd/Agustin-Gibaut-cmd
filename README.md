@@ -83,6 +83,7 @@ Una aplicación web full-stack diseñada para la gestión de servicios técnicos
   </tr>
 </table>
 
+
 </div>
 <br>
 <br>
